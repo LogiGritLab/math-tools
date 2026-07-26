@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="images/logo.png" alt="LogiGrit Math Logo" width="180">
+  <img src="images/logo.png" alt="LogiGrit Math Logo" width="120">
 </p>
 
 <h1 align="center">LogiGrit Math</h1>
@@ -21,9 +21,9 @@
 
 # 🇯🇵 日本語
 
-## 🌐 デモ
+## 🌐 計算練習サイト
 
-https://ユーザー名.github.io/arithmetic-drill/
+https://logigritlab.github.io/math-tools/
 
 ---
 
@@ -33,7 +33,7 @@ https://ユーザー名.github.io/arithmetic-drill/
 
 たし算・ひき算・かけ算・わり算の問題をランダムに生成するため、何度でも繰り返し学習できます。
 
-シンプルで使いやすい画面設計により、子どもたちが楽しく計算力を身につけられるように設計されています。
+シンプルで使いやすい画面設計により、子どもたちが楽しみながら計算力を身につけられるよう設計されています。
 
 ---
 
@@ -102,7 +102,7 @@ images/
 
 ## 🎯 LogiGrit Mathについて
 
-**LogiGrit Math** は、子どもから大人まで、世界中の学習者が楽しく数学を学べる教材・パズル・学習ツールを制作しています。
+**LogiGrit Math** は、子どもから大人まで、世界中の学習者が楽しく数学を学べる教材や学習ツールを制作しています。
 
 計算力だけでなく、
 
@@ -124,15 +124,15 @@ Founder of **LogiGrit Math**
 
 # 🇺🇸 English
 
-## 🌐 Live Demo
+## 🌐 Online Practice
 
-https://username.github.io/arithmetic-drill/
+https://logigritlab.github.io/math-tools/
 
 ---
 
 ## 📖 About
 
-**Arithmetic Drill** is a free web-based arithmetic practice tool for elementary school students.
+**Arithmetic Drill** is a free online arithmetic practice website for elementary school students.
 
 It generates random addition, subtraction, multiplication, and division problems, allowing unlimited practice.
 
@@ -220,3 +220,4 @@ Founder of **LogiGrit Math**
 ---
 
 Thank you for visiting this project!
+
