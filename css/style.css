@@ -297,30 +297,8 @@ button {
   background: #fdf6e3;
   border: 2px solid var(--line);
   border-radius: 18px;
-  padding: 24px 20px 20px 30px;
+  padding: 24px 20px 20px 20px;
   box-shadow: var(--shadow);
-  background-image:
-    radial-gradient(circle 5px at 14px 34px, var(--paper) 5px, transparent 5.5px),
-    radial-gradient(circle 5px at 14px 96px, var(--paper) 5px, transparent 5.5px),
-    radial-gradient(circle 5px at 14px 158px, var(--paper) 5px, transparent 5.5px),
-    radial-gradient(circle 5px at 14px 220px, var(--paper) 5px, transparent 5.5px),
-    radial-gradient(circle 5px at 14px 282px, var(--paper) 5px, transparent 5.5px),
-    radial-gradient(circle 5px at 14px 344px, var(--paper) 5px, transparent 5.5px);
-}
-
-.card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 18px;
-  pointer-events: none;
-  background-image:
-    radial-gradient(circle 5px at 14px 34px, transparent 4.6px, var(--line-strong) 4.6px 5.4px, transparent 5.4px),
-    radial-gradient(circle 5px at 14px 96px, transparent 4.6px, var(--line-strong) 4.6px 5.4px, transparent 5.4px),
-    radial-gradient(circle 5px at 14px 158px, transparent 4.6px, var(--line-strong) 4.6px 5.4px, transparent 5.4px),
-    radial-gradient(circle 5px at 14px 220px, transparent 4.6px, var(--line-strong) 4.6px 5.4px, transparent 5.4px),
-    radial-gradient(circle 5px at 14px 282px, transparent 4.6px, var(--line-strong) 4.6px 5.4px, transparent 5.4px),
-    radial-gradient(circle 5px at 14px 344px, transparent 4.6px, var(--line-strong) 4.6px 5.4px, transparent 5.4px);
 }
 
 .feedback {
@@ -644,7 +622,7 @@ button {
   .problem.compact { font-size: 2.5rem; }
   .problem.tight { font-size: 1.8rem; }
   
-  .card { padding: 22px 14px 18px 24px; }
+  .card { padding: 22px 14px 18px 14px; }
   
   .keypad { gap: 6px; }
   .key {
@@ -663,7 +641,7 @@ button {
 
 @media (min-width: 640px) {
   .app { max-width: 560px; }
-  .card { padding: 30px 26px 26px 36px; }
+  .card { padding: 30px 26px 26px 26px; }
   
   .key {
     height: 80px;
