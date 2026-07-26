@@ -21,7 +21,7 @@
 
 # 🇯🇵 日本語
 
-## 🌐 計算練習サイト
+## 🌐「四則演算ドリル」サイト
 
 https://logigritlab.github.io/math-tools/
 
