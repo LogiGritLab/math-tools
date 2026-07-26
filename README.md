@@ -39,18 +39,13 @@ https://logigritlab.github.io/math-tools/
 
 ## ✨ 特徴
 
-- たし算
-- ひき算
-- かけ算
-- わり算
+- たし算、ひき算、かけ算、わり算の計算練習が可能
 - 1～3けたに対応
 - ランダムに問題を生成
-- テンキー入力対応
-- キーボード入力対応
+- テンキー・キーボード入力対応
 - 正解数・不正解数・連続正解数を表示
-- 日本語・英語対応
+- 日本語・英語併記
 - スマートフォン・タブレット・PC対応
-- 登録不要
 - 完全無料
 
 ---
@@ -66,9 +61,6 @@ https://logigritlab.github.io/math-tools/
 
 ---
 
-## 📷 スクリーンショット
-
-![Arithmetic Drill Screenshot](images/screenshot.png)
 
 ---
 
@@ -86,19 +78,11 @@ js/
 
 images/
     logo.png
-    screenshot.png
+
 ```
 
 ---
 
-## 💻 使用技術
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts
-
----
 
 ## 🎯 LogiGrit Mathについて
 
@@ -116,9 +100,9 @@ images/
 
 ## 👤 作者
 
-**Hiro**
+Hiro
 
-Founder of **LogiGrit Math**
+LogiGrit Math
 
 ---
 
@@ -167,11 +151,6 @@ The simple and intuitive interface helps children improve their calculation skil
 5. Press **Submit** or **Enter**.
 6. Your Correct, Incorrect, and Streak counts are updated automatically.
 
----
-
-## 📷 Screenshot
-
-![Arithmetic Drill Screenshot](images/screenshot.png)
 
 ---
 
@@ -191,15 +170,6 @@ images/
     logo.png
     screenshot.png
 ```
-
----
-
-## 💻 Technologies
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts
 
 ---
 
