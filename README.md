@@ -1,4 +1,4 @@
-````markdown
+
 <p align="center">
   <img src="images/logo.png" alt="LogiGrit Math Logo" width="180">
 </p>
@@ -220,4 +220,3 @@ Founder of **LogiGrit Math**
 ---
 
 Thank you for visiting this project!
-````
