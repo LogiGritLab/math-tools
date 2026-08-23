@@ -239,7 +239,7 @@ function applyModeUI() {
 
   subTitle.textContent = `${currentDigits}けたの${meta.labelJa} / ${digitPrefixEn[currentDigits]}-Digit ${meta.labelEn}`;
   opSymbolEl.textContent = meta.symbol;
-  document.title = '四則演算ドリル / Arithmetic Drill';
+  document.title = '四則演算 練習サイト / Arithmetic Drill';
 
   problemEl.classList.remove('compact', 'tight');
   if (currentDigits === 2 || currentOp === 'mul' || currentOp === 'div') {
