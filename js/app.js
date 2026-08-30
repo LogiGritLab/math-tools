@@ -63,7 +63,7 @@ const wrongCountEl = document.getElementById('wrongCount');
 const streakCountEl = document.getElementById('streakCount');
 const resetBtn = document.getElementById('resetBtn');
 
-const INPUT_HINT_IDLE = '答えの欄をクリック → キーボードでも入力できます / Click the answer box to type.';
+const INPUT_HINT_IDLE = '';
 const INPUT_HINT_ACTIVE = 'キーボードで数字を入力できます（Enterで答える） / Type numbers and press Enter.';
 
 // State
