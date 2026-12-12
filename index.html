@@ -1,128 +1,13 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="四則演算 練習サイト / Arithmetic Drill - たし算・ひき算・かけ算・わり算 / Addition, Subtraction, Multiplication, Division. 1〜3けた対応 / 1-3 digits.">
-<title>四則演算 練習サイト  / Arithmetic Drill</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <title>四則演算 練習ノートへ移動します</title>
+  <link rel="canonical" href="https://logigritlab.github.io/arithmetic-drill_JP/">
+  <meta http-equiv="refresh" content="0; url=https://logigritlab.github.io/arithmetic-drill_JP/">
+  <script>window.location.replace("https://logigritlab.github.io/arithmetic-drill_JP/");</script>
 </head>
 <body>
-  <div class="bg-pattern" aria-hidden="true"></div>
-
-  <div class="app">
-    <header class="header">
-      <div class="header-text">
-        <h1>
-          四則演算 練習サイト  / Arithmetic Drill
-          <svg class="title-underline" viewBox="0 0 220 18" aria-hidden="true">
-            <path d="M4 10 C 40 2, 70 16, 110 8 C 150 1, 180 15, 216 6" />
-          </svg>
-        </h1>
-        <p class="sub" id="subTitle">1けたのたし算 / Single-Digit Addition</p>
-      </div>
-      <button type="button" id="resetBtn" class="btn-ghost" title="スコアをリセット / Reset">
-        <span class="btn-ghost-icon">✕</span>リセット / Reset
-      </button>
-    </header>
-
-    <section class="controls" aria-label="練習メニュー / Training Menu">
-      <div class="control-group">
-        <span class="control-label">演算 / Operation</span>
-        <div class="chip-row" id="opMenu" role="tablist">
-          <button type="button" class="chip active" data-op="add" role="tab" aria-selected="true">たし算 / Addition</button>
-          <button type="button" class="chip" data-op="sub" role="tab" aria-selected="false">ひき算 / Subtraction</button>
-          <button type="button" class="chip" data-op="mul" role="tab" aria-selected="false">かけ算 / Multiplication</button>
-          <button type="button" class="chip" data-op="div" role="tab" aria-selected="false">わり算 / Division</button>
-        </div>
-      </div>
-      <div class="control-group">
-        <span class="control-label">けた数 / Digits</span>
-        <div class="chip-row" id="digitMenu" role="tablist">
-          <button type="button" class="chip active" data-digits="1" role="tab" aria-selected="true">1けた / 1 Digit</button>
-          <button type="button" class="chip" data-digits="2" role="tab" aria-selected="false">2けた / 2 Digits</button>
-          <button type="button" class="chip" data-digits="3" role="tab" aria-selected="false" id="digit3Btn">3けた / 3 Digits</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="stats" aria-label="スコア / Score">
-      <div class="stat stat-ok">
-        <span class="stat-label">正解 / Correct</span>
-        <span class="stat-value ok" id="correctCount">0</span>
-      </div>
-      <div class="stat stat-ng">
-        <span class="stat-label">不正解 / Incorrect</span>
-        <span class="stat-value ng" id="wrongCount">0</span>
-      </div>
-      <div class="stat stat-streak">
-        <span class="stat-label">連続 / Streak</span>
-        <span class="stat-value streak" id="streakCount">0</span>
-      </div>
-    </section>
-
-    <main class="card">
-      
-      <div class="feedback empty" id="feedback" aria-live="polite">
-        <span id="feedbackText"></span>
-        <button type="button" id="nextProblemBtn" class="btn-next" hidden>次へ / Next ⏎</button>
-      </div>
-
-      <div class="problem" id="problem" aria-live="polite">
-        <span id="numA">0</span>
-        <span class="op" id="opSymbol">＋</span>
-        <span id="numB">0</span>
-        <span class="eq">＝</span>
-        <span class="answer-wrap">
-          <button type="button" class="answer-area" id="answerArea" aria-label="答えの入力欄 / Answer input field">
-            <span class="answer-slot" id="answerDisplay">?</span>
-            <span class="caret" aria-hidden="true"></span>
-          </button>
-        </span>
-      </div>
-
-      <p class="input-hint" id="inputHint"></p>
-      <p class="hint-note" id="hintNote"></p>
-
-      <div class="answer-field">
-        <input
-          type="text"
-          id="answerInput"
-          inputmode="none"
-          pattern="[0-9]*"
-          autocomplete="off"
-          aria-label="答え / Answer"
-          maxlength="7"
-        >
-      </div>
-
-      <div class="keypad" id="keypad" aria-label="数字キー / Numpad">
-        <button type="button" class="key" data-key="7">7</button>
-        <button type="button" class="key" data-key="8">8</button>
-        <button type="button" class="key" data-key="9">9</button>
-        <button type="button" class="key key-action" data-key="clear" aria-label="すべて消す / Clear">C</button>
-        
-        <button type="button" class="key" data-key="4">4</button>
-        <button type="button" class="key" data-key="5">5</button>
-        <button type="button" class="key" data-key="6">6</button>
-        <button type="button" class="key key-action" data-key="back" aria-label="1文字消す / Backspace">⌫</button>
-        
-        <button type="button" class="key" data-key="1">1</button>
-        <button type="button" class="key" data-key="2">2</button>
-        <button type="button" class="key" data-key="3">3</button>
-        
-        <button type="button" class="key key-zero" data-key="0">0</button>
-        <button type="button" class="key key-submit" data-key="submit">答える / Submit</button>
-      </div>
-
-    </main>
-
-    <p class="footer-note">✎ テンキーとキーボード、どちらでも答えられます / You can answer using either the numpad or your keyboard.</p>
-  </div>
-
-<script src="js/app.js"></script>
+  <p>ページを移動しています。自動で切り替わらない場合は <a href="https://logigritlab.github.io/arithmetic-drill_JP/">こちら</a> をクリックしてください。</p>
 </body>
 </html>
